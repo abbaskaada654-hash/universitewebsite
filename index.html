@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة القبول الجامعي - جامعة حلب</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="header-top">
+        <div class="team-credit">من صنع فريق طلبة نبل والزهراء</div>
+        <div class="nav-links">
+            <a href="#">الخريجون</a>
+            <a href="#">المدونة</a>
+            <a href="#">Home</a>
+            <a href="#">اتصل بنا</a>
+        </div>
+        <div class="university-logo-header">
+            <img src="images/university_logo.png" alt="شعار جامعة حلب">
+            <span>جامعة حلب</span>
+        </div>
+    </div>
+
+    <div class="login-container">
+        <div class="glass-card">
+            <div class="card-left">
+                <h2>بوابة القبول الجامعي</h2>
+                <p>أكاديمية وتقنية مميزة لتحديد مستقبل طلابنا</p>
+            </div>
+            <div class="card-right">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="fullName">الاسم الثلاثي</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="أدخل اسمك الثلاثي" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف</label>
+                        <input type="tel" id="phone" name="phone" placeholder="أدخل رقم هاتفك" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>نوع الطالب</label>
+                        <select id="studentType" name="studentType" required>
+                            <option value="">اختر نوع الطالب</option>
+                            <option value="university">طالب جامعي</option>
+                            <option value="baccalaureate">طالب بكالوريا</option>
+                        </select>
+                    </div>
+
+                    <div id="baccalaureateNumberField" class="form-group" style="display: none;">
+                        <label for="baccalaureateNumber">رقم الاكتتاب</label>
+                        <input type="text" id="baccalaureateNumber" name="baccalaureateNumber" placeholder="أدخل رقم الاكتتاب">
+                    </div>
+
+                    <button type="submit" class="submit-button">تسجيل الدخول</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <span>&copy; 2023 جامعة حلب. جميع الحقوق محفوظة.</span>
+        <div class="footer-links">
+            <a href="#">سياسة الخصوصية</a>
+            <a href="#">شروط الخدمة</a>
+            <a href="#">اتصل بنا</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

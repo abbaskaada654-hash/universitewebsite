@@ -1,0 +1,338 @@
+/* تنسيقات عامة */
+body {
+    direction: rtl;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0c0c0c;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* الشريط العلوي (Header Top) */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #121212;
+    border-bottom: 1px solid #333;
+    flex-wrap: wrap; /* للسماح للعناصر بالنزول لسطر جديد عند الشاشات الصغيرة */
+}
+
+/* عبارة الفريق */
+.team-credit {
+    font-size: 1.2em; /* حجم أكبر */
+    font-weight: bold;
+    color: #ffd700; /* لون ذهبي */
+    text-align: center; /* توسيط النص */
+    width: 100%; /* جعلها تأخذ كامل العرض */
+    order: -1; /* وضعها في الأعلى */
+    margin-bottom: 10px;
+}
+
+.header-top .university-logo-header {
+    display: flex;
+    align-items: center;
+}
+
+.header-top .university-logo-header img {
+    height: 40px;
+    margin-left: 10px;
+}
+
+.header-top .university-logo-header span {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #e6b800;
+}
+
+.header-top .nav-links a {
+    color: #999;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 1em;
+    transition: color 0.3s ease;
+}
+
+.header-top .nav-links a:hover {
+    color: #ffcc00;
+}
+
+/* واجهة التسجيل الأولى */
+.login-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.glass-card {
+    display: flex;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    width: 100%;
+    max-width: 900px;
+    color: #f0f0f0;
+}
+
+.card-left {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: right;
+    border-inline-end: 1px solid #333;
+    margin-left: 30px;
+}
+
+.card-left h2 {
+    font-size: 2.8em;
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+.card-left p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+.card-right {
+    flex: 1.2;
+    padding: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #e6b800;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid #444;
+    background-color: #222;
+    color: #f0f0f0;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #ffcc00;
+    box-shadow: 0 0 0 3px rgba(255, 204, 0, 0.3);
+    outline: none;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(90deg, #ffcc00 0%, #ff9900 100%);
+    color: #111;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 15px;
+}
+
+.submit-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255, 204, 0, 0.3);
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #121212;
+    border-top: 1px solid #333;
+    color: #999;
+    font-size: 0.9em;
+}
+
+.footer-links a {
+    color: #999;
+    text-decoration: none;
+    margin-right: 20px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ffcc00;
+}
+
+/* تنسيقات صفحة الكليات (تصميم جديد) */
+.college-page-container {
+    flex-grow: 1;
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.college-page-container h1 {
+    font-size: 3em;
+    color: #FFD700;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+}.intro-text {
+    font-size: 1.1em;
+    color: #ccc;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+}
+
+.college-section {
+    margin-bottom: 50px;
+    text-align: right;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; /* المحاذاة لليمين */
+    margin-bottom: 30px;
+}
+
+.section-header h2 {
+    font-size: 2.2em;
+    color: #ffd700;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+    margin: 0;
+    margin-right: 15px;
+}
+
+.section-icon {
+    font-size: 2.5em;
+    color: #e6b800;
+}
+
+.college-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.college-card {
+    background-color: #1a1a1a;
+    border-radius: 12px;
+    border: 1px solid #444;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+    padding: 25px;
+    text-align: right;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.college-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+    background-color: #2a2a2a;
+}
+
+.college-card .icon {
+    font-size: 3em;
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+.college-card h3 {
+    font-size: 1.5em;
+    color: #e6b800;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.college-card p {
+    font-size: 0.95em;
+    color: #b0b0b0;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* التجاوبية */
+@media (max-width: 768px) {
+    .glass-card {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .card-left {
+        border-inline-end: none;
+        border-bottom: 1px solid #333;
+        margin-left: 0;
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+    }
+
+    .card-left h2 {
+    font-size: 2em;
+    }
+
+    .header-top, .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .team-credit {
+        font-size: 1em;
+        margin-bottom: 10px;
+    }
+
+    .header-top .nav-links {
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+
+    .header-top .nav-links a {
+        margin: 0 10px;
+    }
+
+    .footer-links {
+        margin-top: 15px;
+    }
+
+    .footer-links a {
+        margin: 0 10px;
+    }
+
+    .college-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .college-card {
+        align-items: center; /* توسيط محتوى البطاقات في شاشات الجوال */
+        text-align: center;
+    }
+
+    .section-header {
+        justify-content: center; /* توسيط عناوين الأقسام */
+    }
+}
